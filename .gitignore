@@ -1,0 +1,21 @@
+# Ignore build folder
+/build/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore input/output binary files
+input.bin
+output.bin
+
+# Ignore PyTorch compile debug folder
+/torch_compile_debug/
+
+# Ignore image outputs
+*.png
+
+# Ignore IDE folder
+.idea/
+
